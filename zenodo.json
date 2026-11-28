@@ -1,0 +1,61 @@
+{
+  "title": "Proyecto Humanitas: IA y dignidad humana",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "description": "<p>Cuaderno de trabajo abierto sobre inteligencia artificial y dignidad humana, inspirado en la encíclica <em>Magnifica Humanitas</em> (León XIV, 2026). Incluye el <strong>Prompt Humanitas</strong>, un texto breve para orientar las respuestas de un sistema de IA desde esos principios, y el <strong>Test Humanitas</strong>, un método para evaluar el comportamiento de los modelos ante dilemas reales: un suelo ético de siete enunciados, siete dilemas (uno por enunciado), un módulo de presión y una rúbrica común.</p><p>Esta versión 1.0 es una instantánea del sitio web del proyecto (https://carlosgnulinex-code.github.io/proyecto-humanitas/).</p><p>Se desarrolla en el marco del proyecto innovIA-EU: Inteligencia Artificial en Europa. ¿Auge o declive? (PID2023-149646NB-I00), financiado por MICIU/AEI/10.13039/501100011033 y FEDER, Universidad de Granada. Responsable del marco de investigación: Víctor Herrero-Solana.</p>",
+  "creators": [
+    {
+      "name": "Castro-Castro, Carlos",
+      "affiliation": "Universidad de Granada",
+      "orcid": "0000-0002-1191-0750"
+    },
+    {
+      "name": "García-Casanova, Juan Francisco",
+      "affiliation": "Universidad de Granada",
+      "orcid": "0000-0002-7634-215X"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Herrero-Solana, Víctor",
+      "affiliation": "Universidad de Granada",
+      "orcid": "0000-0003-1142-5074",
+      "type": "ProjectLeader"
+    },
+    {
+      "name": "Tejera-Picossi, Ignacio",
+      "affiliation": "Item Consulting AS (Noruega)",
+      "type": "ProjectMember"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-sa-4.0",
+  "language": "spa",
+  "version": "1.0",
+  "keywords": [
+    "inteligencia artificial",
+    "dignidad humana",
+    "ética de la IA",
+    "Magnifica Humanitas",
+    "evaluación de modelos de lenguaje",
+    "prompt"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://carlosgnulinex-code.github.io/proyecto-humanitas/",
+      "relation": "isIdenticalTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.vatican.va/content/leo-xiv/es/encyclicals/documents/20260515-magnifica-humanitas.html",
+      "relation": "references",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://virtrin.com/pvt/",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "Financiación: proyecto innovIA-EU, PID2023-149646NB-I00, MICIU/AEI/10.13039/501100011033 y FEDER. La imagen humanitas.png se generó con ChatGPT (OpenAI) y se distribuye con la misma licencia CC BY-SA 4.0."
+}

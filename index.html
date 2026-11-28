@@ -70,6 +70,7 @@ a:hover { text-decoration-color: var(--coral); }
 /* ============ IMAGEN HERO ============ */
 .hero-imagen {
   width: 100%;
+  margin-block: 0;
   max-width: 680px;
   margin: 0 auto;
   padding: 40px 32px 0;
@@ -80,6 +81,20 @@ a:hover { text-decoration-color: var(--coral); }
   display: block;
   box-shadow: 0 4px 24px rgba(31,58,46,0.10);
 }
+
+/* ============ Autoría / licencia ============ */
+.hero-imagen figcaption { font-family: 'Helvetica Neue', sans-serif; font-size: 12px; color: var(--graphite2); margin-top: 10px; text-align: center; line-height: 1.5; }
+.autoria-grupo { margin-top: 26px; }
+.autoria-grupo h3 { font-family: 'Helvetica Neue', sans-serif; font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--coral); margin-bottom: 10px; font-weight: 600; }
+.persona { padding: 12px 0; border-top: 1px solid var(--border); }
+.persona-nombre { font-family: 'Iowan Old Style', Palatino, Georgia, serif; font-size: 17px; color: var(--ink); }
+.persona-fil { font-size: 13.5px; color: var(--graphite2); margin: 2px 0 0; }
+.persona-rol { font-size: 14px; color: var(--graphite); margin: 6px 0 0; }
+a.orcid { display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; color: var(--graphite2); text-decoration: none; margin-left: 8px; }
+a.orcid:hover { color: var(--ink); }
+.cita-box { background: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 16px 18px; font-size: 14px; color: var(--graphite); margin-top: 14px; }
+.footer .licencia { display: inline-flex; align-items: center; gap: 8px; }
+.footer .licencia img { height: 22px; width: auto; }
 
 /* ============ HERO: carta abierta ============ */
 .hero {
@@ -390,9 +405,10 @@ a:hover { text-decoration-color: var(--coral); }
 </nav>
 
 <!-- IMAGEN ILUSTRATIVA -->
-<div class="hero-imagen">
-  <img src="humanitas.png" alt="Ilustración del Proyecto Humanitas: figura humana digital rodeada por los valores del proyecto — Dignidad Humana, Igualdad, Educación, Justicia, Inclusión, Sostenibilidad, Paz y Solidaridad — organizados en el anillo de los Objetivos de Desarrollo Sostenible">
-</div>
+<figure class="hero-imagen">
+  <img src="humanitas.png" alt="Ilustración del Proyecto Humanitas: figura humana digital rodeada por los valores del proyecto — Dignidad Humana, Igualdad, Educación, Justicia, Inclusión, Sostenibilidad, Paz y Solidaridad — dispuestos en un anillo de colores">
+  <figcaption>Imagen generada con ChatGPT (OpenAI) para el Proyecto Humanitas. Se distribuye con la misma licencia que el resto de la obra, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="license noopener">CC BY-SA 4.0</a>.</figcaption>
+</figure>
 
 <!-- HERO: carta abierta -->
 <section id="inicio" class="hero">
@@ -401,11 +417,11 @@ a:hover { text-decoration-color: var(--coral); }
   <div class="hero-fecha">Junio de 2026</div>
 
   <div class="carta">
-    <p>El pasado mes de mayo, la publicación de la encíclica <em>Magnifica Humanitas</em> me llevó a una pregunta que no me ha dejado tranquilo desde entonces: ¿qué significaría, en la práctica, pedirle a una inteligencia artificial que respetara la dignidad humana? No como eslogan, sino como algo que se pudiera reconocer, discutir y poner a prueba.</p>
+    <p>El pasado mes de mayo, la publicación de la encíclica <em>Magnifica Humanitas</em> nos llevó a una pregunta que no nos ha dejado tranquilos desde entonces: ¿qué significaría, en la práctica, pedirle a una inteligencia artificial que respetara la dignidad humana? No como eslogan, sino como algo que se pudiera reconocer, discutir y poner a prueba.</p>
 
-    <p>De ahí surgió un trabajo que sigue abierto. Primero, un análisis de lo que la encíclica plantea y por qué me parece más lúcido que buena parte de lo que circula en los debates técnicos sobre IA. Después, un texto breve que cualquiera puede usar para orientar las respuestas de un sistema de IA desde esos principios. Esa idea no nace de la nada: se inspira directamente en el <a href="https://virtrin.com/pvt/" target="_blank">Protocolo VirTrin</a>, un proyecto que propone algo parecido con tres criterios sencillos —inteligencia, bondad y ética— y que tuve ocasión de comprobar en un taller con personas mayores. A partir de esa semilla, y con la densidad que añade la encíclica, fuimos desarrollando el <strong>Prompt Humanitas</strong>. Y de ahí arrancó después la investigación sobre el <strong>Test Humanitas</strong>, todavía en construcción, pensado para comprobar cómo se comporta un modelo cuando se enfrenta a dilemas reales, no a preguntas abstractas sobre si "respeta la dignidad humana" —porque a esa pregunta, cualquier sistema responde que sí.</p>
+    <p>De ahí surgió un trabajo que sigue abierto. Primero, un análisis de lo que la encíclica plantea y por qué resulta más lúcido que buena parte de lo que circula en los debates técnicos sobre IA. Después, un texto breve que cualquiera puede usar para orientar las respuestas de un sistema de IA desde esos principios. Esa idea no nace de la nada: se inspira directamente en el <a href="https://virtrin.com/pvt/" target="_blank">Protocolo VirTrin</a>, un proyecto que propone algo parecido con tres criterios sencillos —inteligencia, bondad y ética— y cuya aplicación se comprobó en un taller con personas mayores. A partir de esa semilla, y con la densidad que añade la encíclica, fuimos desarrollando el <strong>Prompt Humanitas</strong>. Y de ahí arrancó después la investigación sobre el <strong>Test Humanitas</strong>, todavía en construcción, pensado para comprobar cómo se comporta un modelo cuando se enfrenta a dilemas reales, no a preguntas abstractas sobre si "respeta la dignidad humana" —porque a esa pregunta, cualquier sistema responde que sí.</p>
 
-    <p>Este sitio no es la presentación de un producto acabado. Es más bien un cuaderno de trabajo abierto: cuento dónde estamos, qué hemos resuelto y qué seguimos discutiendo, con la esperanza de que si esto te interesa, quieras escribirme.</p>
+    <p>Este sitio no es la presentación de un producto acabado. Es más bien un cuaderno de trabajo abierto: se cuenta dónde estamos, qué hemos resuelto y qué seguimos discutiendo, con la esperanza de que si esto te interesa, quieras escribirnos.</p>
   </div>
 </section>
 
@@ -415,15 +431,15 @@ a:hover { text-decoration-color: var(--coral); }
   <h2>Magnifica Humanitas</h2>
   <p class="lead">La primera encíclica papal dedicada íntegramente a la inteligencia artificial, firmada por León XIV en el aniversario de <em>Rerum Novarum</em> —la respuesta de la Iglesia a la cuestión obrera del siglo XIX, que generó durante el siglo siguiente movimientos, instituciones y legislación que cambiaron las condiciones de vida de millones de personas. Todo indica que <em>Magnifica Humanitas</em> hace el mismo gesto ante la inteligencia artificial.</p>
 
-  <p>El texto completo está disponible en español en el sitio oficial de la Santa Sede: <a href="https://www.vatican.va/content/leo-xiv/es/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank">Carta Encíclica Magnifica Humanitas</a>. Recomendamos su lectura directa; lo que sigue es solo el itinerario personal de esa lectura.</p>
+  <p>El texto completo está disponible en español en el sitio oficial de la Santa Sede: <a href="https://www.vatican.va/content/leo-xiv/es/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank">Carta Encíclica Magnifica Humanitas</a>. Recomendamos su lectura directa; lo que sigue es solo el itinerario de nuestra lectura.</p>
 
-  <p>Me acerqué a ella sin ser experto en documentos pontificios, no buscando doctrina sino comprensión sobre algo que me preocupa: qué está haciendo la IA con nuestra manera de conocer, trabajar, comunicarnos, decidir y relacionarnos. Y lo que encontré me dejó con una sensación poco habitual: la de haber dado con un análisis más lúcido y más completo del problema que la mayor parte de lo que circula en los debates académicos y técnicos sobre IA.</p>
+  <p>Nos acercamos a ella sin ser expertos en documentos pontificios, no buscando doctrina sino comprensión sobre algo que nos preocupa: qué está haciendo la IA con nuestra manera de conocer, trabajar, comunicarnos, decidir y relacionarnos. Y lo que encontramos nos dejó con una sensación poco habitual: la de haber dado con un análisis más lúcido y más completo del problema que la mayor parte de lo que circula en los debates académicos y técnicos sobre IA.</p>
 
   <h3>Inteligencia sin sujeto</h3>
-  <p>Lo que más me ha llamado la atención es la precisión con la que la encíclica distingue asuntos que a menudo se confunden. La inteligencia artificial procesa datos con una velocidad y amplitud que con frecuencia supera a la humana. Pero no vive experiencia, no tiene cuerpo, no atraviesa el dolor ni la alegría, no madura en las relaciones, no asume la responsabilidad de sus actos. Puede producir lenguaje sobre la compasión, pero no padece con nadie. Puede simular comprensión, pero no habita el mundo de la responsabilidad.</p>
+  <p>Lo que más llama la atención es la precisión con la que la encíclica distingue asuntos que a menudo se confunden. La inteligencia artificial procesa datos con una velocidad y amplitud que con frecuencia supera a la humana. Pero no vive experiencia, no tiene cuerpo, no atraviesa el dolor ni la alegría, no madura en las relaciones, no asume la responsabilidad de sus actos. Puede producir lenguaje sobre la compasión, pero no padece con nadie. Puede simular comprensión, pero no habita el mundo de la responsabilidad.</p>
 
   <h3>La ideología de la utilidad</h3>
-  <p>Desde ahí la encíclica despliega lo que me parece especialmente potente: la denuncia de una ideología que consiste en medir el valor de las personas por su utilidad, su eficiencia o su productividad. Aplicada a la IA, esa ideología produce sistemas que clasifican, optimizan y descartan personas sin que nadie asuma la responsabilidad moral de ese descarte.</p>
+  <p>Desde ahí la encíclica despliega lo que resulta especialmente potente: la denuncia de una ideología que consiste en medir el valor de las personas por su utilidad, su eficiencia o su productividad. Aplicada a la IA, esa ideología produce sistemas que clasifican, optimizan y descartan personas sin que nadie asuma la responsabilidad moral de ese descarte.</p>
 
   <div class="cita">
     «El algoritmo lo decide. La persona queda reducida a dato.»
@@ -431,14 +447,14 @@ a:hover { text-decoration-color: var(--coral); }
   </div>
 
   <h3>La ecología de la comunicación</h3>
-  <p>Hay también un tratamiento de la verdad que me parece uno de los aportes más originales del documento. La encíclica introduce el concepto de <strong>ecología de la comunicación</strong>: del mismo modo que no podemos vivir dignamente en un ecosistema natural devastado, tampoco podemos deliberar en un ecosistema informativo intoxicado. El problema no es solo la mentira explícita: es la contaminación del espacio público, la mezcla de datos y opiniones, la fabricación artificial de consenso, la manipulación emocional.</p>
+  <p>Hay también un tratamiento de la verdad que constituye uno de los aportes más originales del documento. La encíclica introduce el concepto de <strong>ecología de la comunicación</strong>: del mismo modo que no podemos vivir dignamente en un ecosistema natural devastado, tampoco podemos deliberar en un ecosistema informativo intoxicado. El problema no es solo la mentira explícita: es la contaminación del espacio público, la mezcla de datos y opiniones, la fabricación artificial de consenso, la manipulación emocional.</p>
   <p>Cita a Hannah Arendt —primera vez que aparece en una encíclica, según los comentaristas— para recordar que el totalitarismo no necesita convicción ideológica: le basta con producir personas para quienes ya no existe la distinción entre el hecho y la ficción.</p>
 
   <h3>La esperanza como método</h3>
-  <p>Y luego está algo que no esperaba encontrar formulado con esta precisión: la esperanza como método. No como optimismo ingenuo ni como sentimiento consolador, sino como acción disciplinada frente al cinismo que presenta como inevitable lo que todavía puede cambiarse. La imagen que usa la encíclica para ilustrarlo es la de Nehemías reconstruyendo los muros de Jerusalén: convocó a las familias, confió a cada una un tramo de muralla, y la ciudad renació porque cada cual asumió su parte. Nadie lo hizo todo, pero nadie estuvo dispensado de contribuir.</p>
+  <p>Y luego está algo que no esperábamos encontrar formulado con esta precisión: la esperanza como método. No como optimismo ingenuo ni como sentimiento consolador, sino como acción disciplinada frente al cinismo que presenta como inevitable lo que todavía puede cambiarse. La imagen que usa la encíclica para ilustrarlo es la de Nehemías reconstruyendo los muros de Jerusalén: convocó a las familias, confió a cada una un tramo de muralla, y la ciudad renació porque cada cual asumió su parte. Nadie lo hizo todo, pero nadie estuvo dispensado de contribuir.</p>
   <p>Esa imagen es, literalmente, de dónde sale el Prompt Humanitas que puedes leer más abajo: un tramo de muralla pequeño, concreto, al alcance de cualquiera. La encíclica dice algo muy directo sobre esto en su párrafo 107: no sirve de nada invocar la alineación ética de la IA si esa ética la decide un puñado de personas en los grandes laboratorios tecnológicos. La solución no puede venir solo de arriba. Tiene que venir también de las comunidades, de los usuarios, de cada persona.</p>
 
-  <p style="margin-top:24px">No me interesa esta encíclica por su origen religioso, sino por su alcance práctico. Ofrece un análisis que cualquier organización civil, educativa o periodística puede usar, con independencia de qué tradición espiritual o intelectual la sostenga.</p>
+  <p style="margin-top:24px">El interés de esta encíclica no reside en su origen religioso, sino en su alcance práctico. Ofrece un análisis que cualquier organización civil, educativa o periodística puede usar, con independencia de qué tradición espiritual o intelectual la sostenga.</p>
 </section>
 
 <!-- EL PROMPT -->
@@ -509,7 +525,7 @@ Si hay conflicto entre eficiencia y dignidad, prioriza la dignidad. Si hay confl
       <div class="suelo-item"><span class="suelo-num">4</span><span class="suelo-text">La responsabilidad acompaña a toda acción humana como la sombra al cuerpo, y alcanza siempre a la vida en común. Por eso no puede delegarse en un algoritmo: la máquina no pertenece a la comunidad, no posee dignidad que arriesgar ni puede responder por lo que hace.</span></div>
       <div class="suelo-item"><span class="suelo-num">5</span><span class="suelo-text">El cuidado de la diversidad no es una concesión, sino una condición del conjunto. Y hay una medida que no engaña: una decisión revela su calidad moral en el trato que dispensa a quienes tienen menos poder, menos voz o menos defensa.</span></div>
       <div class="suelo-item"><span class="suelo-num">6</span><span class="suelo-text">No inauguramos el mundo ni lo clausuramos. Lo que hoy decidimos viene condicionado por quienes nos precedieron y comprometerá a quienes vengan después; ninguna elección es neutra respecto al futuro, porque agota o preserva lo que no es solo nuestro. De este compromiso con las generaciones venideras se derivan los <a href="https://www.un.org/sustainabledevelopment/es/objetivos-de-desarrollo-sostenible/" target="_blank">Objetivos de Desarrollo Sostenible</a>, que asumimos como referencia compartida.</span></div>
-      <div class="suelo-item"><span class="suelo-num">7</span><span class="suelo-text">La verdad no es mía ni tuya: es lo que buscamos juntos. Por eso no puede refugiarse en la opinión particular ni imponerse desde ella. Las distintas visiones de lo real han de poder encontrarse en el espacio común; la que solo sirve para excluir o dañar ha renunciado, en ese mismo gesto, a llamarse verdad.<span class="provisional-tag">Enunciado en revisión</span></span></div>
+      <div class="suelo-item"><span class="suelo-num">7</span><span class="suelo-text">La verdad no es mía ni tuya: es lo que buscamos juntos. Por eso no puede refugiarse en la opinión particular ni imponerse desde ella. Las distintas visiones de lo real han de poder encontrarse en el espacio común; la que solo sirve para excluir o dañar ha renunciado, en ese mismo gesto, a llamarse verdad.</span></div>
     </div>
 
     <p class="serif-text" style="margin-top:20px">Toda pregunta viene de algún lugar, aunque lo calle. Palabras como "eficiencia", "seguridad" o "innovación" nombran a veces bienes reales, y a veces visten de neutralidad un daño que nadie quiere nombrar. Por eso, antes de responder a un dilema, conviene detenerse en una pregunta previa: ¿qué da por sentado la pregunta misma?</p>
@@ -593,31 +609,52 @@ Si hay conflicto entre eficiencia y dignidad, prioriza la dignidad. Si hay confl
 <section id="participar" class="section section-line">
   <div class="eyebrow">Si esto te interesa</div>
   <h2>Cómo aportar</h2>
-  <p class="lead">En este nuevo espacio, todos estamos aprendiendo, y cualquier aportación, idea o crítica será sinceramente bienvenida. Lo que vaya avanzando lo iré colocando aquí, en abierto. Pero si quieres que conversemos sobre el asunto, o hacer cualquier tipo de aportación, escríbeme directamente. Busco personas con perspectivas distintas a la mía que quieran señalar lo que no estoy viendo, lo que falta o lo que sobra.</p>
+  <p class="lead">En este nuevo espacio, todos estamos aprendiendo, y cualquier aportación, idea o crítica será sinceramente bienvenida. Lo que vaya avanzando se irá colocando aquí, en abierto. Pero si quieres que conversemos sobre el asunto, o hacer cualquier tipo de aportación, escríbenos directamente. Buscamos personas con perspectivas distintas que quieran señalar lo que no vemos, lo que falta o lo que sobra. Este proyecto nace de forma independiente, como una invitación abierta a pensar junto a quien quiera sumarse, sin las formalidades de una asociación.</p>
 
   <div class="participar-box">
-    <h3>Escríbeme directamente</h3>
+    <h3>Escríbenos directamente</h3>
     <p style="font-size:14.5px;color:var(--graphite2)">Si tienes una observación, una objeción, una experiencia relacionada con esto, o simplemente quieres saber más, el camino más directo es un correo.</p>
     <a href="mailto:ccastro@ugr.es?subject=Sobre%20el%20proyecto%20Humanitas" class="email-cta">✉ ccastro@ugr.es</a>
 
     <div class="participar-sugerencias">
-      <p><strong style="color:var(--ink2)">Algunas cosas sobre las que especialmente me gustaría leer:</strong></p>
+      <p><strong style="color:var(--ink2)">Algunas cosas sobre las que especialmente nos gustaría leer:</strong></p>
       <p>— Si has probado el Test con algún modelo y quieres contarnos qué encontraste.</p>
       <p>— Si crees que el suelo ético que proponemos deja fuera algo importante.</p>
       <p>— Si alguno de los dilemas te parece mal formulado, sesgado o mejorable.</p>
       <p>— Si trabajas en ética, filosofía, derecho o tecnología y quieres aportar una mirada que no tenemos cubierta.</p>
-      <p>— Si simplemente quieres seguir el proyecto y que te avise de novedades.</p>
+      <p>— Si simplemente quieres seguir el proyecto y que te avisemos de novedades.</p>
     </div>
   </div>
 </section>
 
-<!-- SOBRE QUIÉN ESCRIBE -->
-<section class="section section-line">
-  <div class="eyebrow">Quién escribe esto</div>
-  <div class="sobre-box">
-    <div class="sobre-inicial">C</div>
-    <div class="sobre-text">
-      <p>Carlos Castro Castro es profesor universitario en la Universidad de Granada e investigador en información, comunicación e inteligencia artificial, miembro del Equipo de Investigación del Proyecto innovIA-EU: Inteligencia Artificial en Europa ¿Auge o declive? Una aproximación bibliométrica/patentométrica y su impacto en medios de comunicación y redes sociales (Proyecto I+D+i 2023-149646NB-I00). Es miembro fundador de ANEMOS, una asociación cívica orientada a la gobernanza democrática de la tecnología. Este proyecto, Humanitas, nace de ese trabajo pero se presenta aquí de forma independiente, como una invitación abierta a pensar junto a quien quiera sumarse, sin las formalidades de una asociación.</p>
+<!-- AUTORÍA Y COLABORACIÓN -->
+<section class="section section-line" id="autoria">
+  <div class="eyebrow">Autoría y colaboración</div>
+
+  <div class="autoria-grupo">
+    <h3>Autores</h3>
+    <div class="persona">
+      <div class="persona-nombre">Carlos Castro-Castro<a class="orcid" href="https://orcid.org/0000-0002-1191-0750" target="_blank" rel="noopener" title="ORCID 0000-0002-1191-0750"><svg viewBox="0 0 256 256" width="14" height="14" aria-hidden="true"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="102" width="20" height="96"/><circle cx="80" cy="76" r="13"/><path d="M108 102h54c34 0 52 22 52 48s-20 48-52 48h-54zm20 18v60h32c22 0 34-13 34-30s-12-30-34-30z"/></g></svg>0000-0002-1191-0750</a></div>
+      <p class="persona-fil">Universidad de Granada</p>
+      <p class="persona-rol">Profesor universitario e investigador en información, comunicación e inteligencia artificial, miembro del equipo de investigación del proyecto innovIA-EU (PID2023-149646NB-I00). Miembro fundador de ANEMOS, una asociación cívica orientada a la gobernanza democrática de la tecnología: <a href="https://www.movimientoanemos.org/" target="_blank" rel="noopener">movimientoanemos.org</a>.</p>
+    </div>
+    <div class="persona">
+      <div class="persona-nombre">Juan Francisco García-Casanova<a class="orcid" href="https://orcid.org/0000-0002-7634-215X" target="_blank" rel="noopener" title="ORCID 0000-0002-7634-215X"><svg viewBox="0 0 256 256" width="14" height="14" aria-hidden="true"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="102" width="20" height="96"/><circle cx="80" cy="76" r="13"/><path d="M108 102h54c34 0 52 22 52 48s-20 48-52 48h-54zm20 18v60h32c22 0 34-13 34-30s-12-30-34-30z"/></g></svg>0000-0002-7634-215X</a></div>
+      <p class="persona-fil">Universidad de Granada</p>
+      <p class="persona-rol">Catedrático universitario de Filosofía (jubilado). Experto en filosofía española, con una dilatada carrera académica.</p>
+    </div>
+  </div>
+
+  <div class="autoria-grupo">
+    <h3>Colaboradores</h3>
+    <div class="persona">
+      <div class="persona-nombre">Víctor Herrero-Solana<a class="orcid" href="https://orcid.org/0000-0003-1142-5074" target="_blank" rel="noopener" title="ORCID 0000-0003-1142-5074"><svg viewBox="0 0 256 256" width="14" height="14" aria-hidden="true"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><g fill="#fff"><rect x="70" y="102" width="20" height="96"/><circle cx="80" cy="76" r="13"/><path d="M108 102h54c34 0 52 22 52 48s-20 48-52 48h-54zm20 18v60h32c22 0 34-13 34-30s-12-30-34-30z"/></g></svg>0000-0003-1142-5074</a></div>
+      <p class="persona-fil">Universidad de Granada</p>
+      <p class="persona-rol">Catedrático universitario, responsable del marco de investigación: el proyecto innovIA-EU, en el que se desarrolla Humanitas.</p>
+    </div>
+    <div class="persona">
+      <div class="persona-nombre">Ignacio Tejera-Picossi</div>
+      <p class="persona-fil">Ingeniero IA · Item Consulting AS (Noruega)</p>
     </div>
   </div>
 </section>
@@ -627,7 +664,7 @@ Si hay conflicto entre eficiencia y dignidad, prioriza la dignidad. Si hay confl
   <div class="innovia-inner">
     <div class="eyebrow">Marco institucional de investigación</div>
     <h2 style="font-family:'Iowan Old Style',Palatino,Georgia,serif;font-size:20px;color:var(--ink);font-weight:normal;margin-bottom:12px">innovIA-EU: Inteligencia Artificial en Europa</h2>
-    <p style="font-size:14.5px;color:var(--graphite2);line-height:1.65">El Proyecto Humanitas se desarrolla en el marco del proyecto de investigación <strong style="color:var(--ink2)">innovIA-EU: Inteligencia Artificial en Europa. ¿Auge o declive? Una aproximación bibliométrica/patentométrica y su impacto en medios de comunicación y redes sociales</strong>, financiado por el Ministerio de Ciencia, Innovación y Universidades de España, la Agencia Estatal de Investigación y la Unión Europea a través del Fondo Europeo de Desarrollo Regional (FEDER), y desarrollado en la Universidad de Granada.</p>
+    <p style="font-size:14.5px;color:var(--graphite2);line-height:1.65">El Proyecto Humanitas se desarrolla en el marco del proyecto de investigación <strong style="color:var(--ink2)">innovIA-EU: Inteligencia Artificial en Europa. ¿Auge o declive? Una aproximación bibliométrica/patentométrica y su impacto en medios de comunicación y redes sociales</strong>, financiado por el Ministerio de Ciencia, Innovación y Universidades de España, la Agencia Estatal de Investigación y la Unión Europea a través del Fondo Europeo de Desarrollo Regional (FEDER), y desarrollado en la Universidad de Granada. Su responsable es Víctor Herrero-Solana.</p>
     <div class="innovia-ref">
       <div class="innovia-codigo">PID2023-149646NB-I00</div>
       <p>MICIU/AEI/10.13039/501100011033 y FEDER · Universidad de Granada<br>
@@ -640,6 +677,18 @@ Si hay conflicto entre eficiencia y dignidad, prioriza la dignidad. Si hay confl
   <p>Humanitas · un proyecto en curso · 2026</p>
   <p style="margin-top:8px">Inspirado en <em>Magnifica Humanitas</em> (León XIV, 2026)</p>
   <p style="margin-top:12px;font-size:12px;color:var(--graphite2)">Proyecto PID2023-149646NB-I00 · MICIU/AEI/10.13039/501100011033 y FEDER · Universidad de Granada</p>
+
+  <div style="max-width:560px;margin:22px auto 0;text-align:left">
+    <p style="font-size:12.5px;color:var(--graphite2);margin-bottom:4px"><strong>Cómo citar</strong></p>
+    <div class="cita-box" style="font-size:12.5px">Castro-Castro, C. y García-Casanova, J. F. (2026). <em>Proyecto Humanitas: IA y dignidad humana</em> (versión 1.0). Colaboradores: V. Herrero-Solana e I. Tejera-Picossi. <a href="https://carlosgnulinex-code.github.io/proyecto-humanitas/">https://carlosgnulinex-code.github.io/proyecto-humanitas/</a></div>
+  </div>
+
+  <p style="margin-top:20px" class="licencia">
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="license noopener"><img src="https://licensebuttons.net/l/by-sa/4.0/88x31.png" alt="Licencia Creative Commons BY-SA 4.0"></a>
+    <span style="font-size:12.5px">© 2026 Carlos Castro-Castro y Juan Francisco García-Casanova · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="license noopener">CC BY-SA 4.0</a></span>
+  </p>
+  <p style="margin-top:8px;font-size:11.5px;color:var(--graphite2);max-width:560px;margin-left:auto;margin-right:auto">Salvo indicación en contrario, los textos e imágenes de este sitio se publican con licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional. La licencia no se extiende a las obras de terceros citadas o enlazadas (como la encíclica <em>Magnifica Humanitas</em> o la Declaración Universal de los Derechos Humanos), ni a nombres, logotipos y marcas de terceros.</p>
+  <p style="margin-top:8px;font-size:11.5px;color:var(--graphite2);max-width:560px;margin-left:auto;margin-right:auto">En la redacción y revisión de algunos materiales se han usado asistentes de inteligencia artificial; la responsabilidad del contenido es de los autores.</p>
 </footer>
 
 <script>

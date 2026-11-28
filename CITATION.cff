@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Si utiliza este material, cítelo con los metadatos de este fichero."
+type: dataset
+title: "Proyecto Humanitas: IA y dignidad humana"
+version: "1.0"
+date-released: 2026-11-28
+license: CC-BY-SA-4.0
+url: "https://carlosgnulinex-code.github.io/proyecto-humanitas/"
+repository-code: "https://github.com/carlosgnulinex-code/proyecto-humanitas"
+authors:
+  - family-names: "Castro-Castro"
+    given-names: "Carlos"
+    orcid: "https://orcid.org/0000-0002-1191-0750"
+    affiliation: "Universidad de Granada"
+  - family-names: "García-Casanova"
+    given-names: "Juan Francisco"
+    orcid: "https://orcid.org/0000-0002-7634-215X"
+    affiliation: "Universidad de Granada"
+keywords:
+  - inteligencia artificial
+  - dignidad humana
+  - ética de la IA
+  - Magnifica Humanitas
+  - evaluación de modelos de lenguaje
+  - prompt
